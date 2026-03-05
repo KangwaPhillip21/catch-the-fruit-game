@@ -1,20 +1,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Catch The Fruit Game</title>
-<link rel="stylesheet" href="style.css">
+    <title>Catch The Fruit 🍎</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <h1>Catch The Fruit 🍎</h1>
+
 <p>Score: <span id="score">0</span></p>
+<p>Lives: <span id="lives">3</span></p>
 
 <div id="game">
-<div id="basket"></div>
+    <div id="basket"></div>
+</div>
+
+<div id="gameOver" class="hidden">
+    <h2>Game Over!</h2>
+    <button onclick="restartGame()">Play Again</button>
 </div>
 
 <script src="script.js"></script>
-
 </body>
 </html>
